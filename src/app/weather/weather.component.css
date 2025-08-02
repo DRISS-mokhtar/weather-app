@@ -1,0 +1,83 @@
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 30px;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #0984e3);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  color: white;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.input-group {
+  margin-bottom: 30px;
+}
+
+input {
+  padding: 15px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 25px;
+  width: 250px;
+  font-size: 16px;
+  outline: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+button {
+  padding: 15px 25px;
+  background-color: #00b894;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+button:hover:not(:disabled) {
+  background-color: #00a085;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  background-color: #ddd;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.result {
+  background: rgba(255,255,255,0.2);
+  padding: 25px;
+  border-radius: 15px;
+  margin-top: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.result h3 {
+  margin-bottom: 15px;
+  font-size: 1.5em;
+}
+
+.result p {
+  margin: 10px 0;
+  font-size: 1.2em;
+}
+
+.error {
+  color: #ff6b6b;
+  background: rgba(255,255,255,0.9);
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-weight: bold;
+}
